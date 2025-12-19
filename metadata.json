@@ -1,0 +1,5 @@
+{
+  "name": "Data-Viz Dashboard",
+  "description": "An advanced data analysis application that uses Gemini to generate insightful visualizations and a dynamic dashboard from user-uploaded CSV data.",
+  "requestFramePermissions": []
+}
